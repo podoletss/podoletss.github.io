@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Фомо</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/sections/header.css">
+    <link rel="stylesheet" href="css/components/buttons.css">
+    <link rel="stylesheet" href="css/components/popups.css">
+    <link rel="stylesheet" href="css/components/content-cards.css">
+    <link rel="stylesheet" href="css/sections/hero.css">
+    <link rel="stylesheet" href="css/sections/definition.css">
+    <link rel="stylesheet" href="css/sections/missing.css">
+    <link rel="stylesheet" href="css/sections/conclusion.css">
+    <link rel="stylesheet" href="css/sections/jomo.css">
+    <link rel="stylesheet" href="css/sections/footer.css">
+</head>
+
+<body>
+    <header class="header">
+        <a class="header__logo" href="/" aria-label="Home">
+            <img src="media/Logo.png" alt="">
+        </a>
+        <nav aria-label="Main navigation">
+            <ul class="header__list">
+                <li><a href="#" class="header__link">News You</a></li>
+                <li><a href="#" class="header__link">About the company</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" aria-labelledby="hero-title">
+            <img class="hero__decoration" src="media/hero-decoration.svg" alt="" width="1239" height="891"
+                decoding="async">
+            <img class="hero__fomo" src="media/hero-fomo.svg" alt="" width="1440" height="473" decoding="async">
+            <div class="hero__content">
+                <h1 id="hero-title" class="hero__title"> fomo</h1>
+                <a href="#site-conclusion" class="button button--primary-l">get the truth now</a>
+            </div>
+        </section>
+
+        <section class="definition">
+            <div class="fomo-universe">
+                <article class="popup popup--s cluster-1">
+                    <p class="popup__text">FOMO dissolves once you get facts. They're right here – take them.</p>
+                    <button class="button--secondary-s">MORE</button>
+                </article>
+
+                <article class="popup popup--m cluster-2">
+                    <p class="popup__text">FOMO is the fear of missing out on an experience "everyone else is having."
+                        Don't let it run the show – dive deeper.</p>
+                    <button class="button--secondary-s">MORE</button>
+                </article>
+
+                <article class="popup popup--s cluster-3">
+                    <p class="popup__text">Fear of missing out. It's about attention control. Take yours back.</p>
+                    <button class="button--secondary-s">MORE</button>
+                </article>
+
+                <article class="popup popup--s cluster-4">
+                    <p class="popup__text">The symptom is simple: anxiety. Break it down into pieces now.</p>
+                    <button class="button--secondary-s">MORE</button>
+                </article>
+
+                <article class="popup popup--m cluster-5">
+                    <p class="popup__text">Your brain hates empty space. FOMO fills it fast. Interrupt the loop – step
+                        in immediately.</p>
+                    <button class="button--secondary-s">MORE</button>
+                </article>
+
+                <article class="popup popup--m cluster-6">
+                    <p class="popup__text">FOMO grows stronger with info-noise and endless feeds. Stop scrolling and
+                        open the next block.</p>
+                    <button class="button--secondary-s">MORE</button>
+                </article>
+            </div>
+
+            <p class="definition__body">
+                Fear of missing out or lost opportunity syndrome — a constant, obsessive feeling that everyone around
+                you
+                is accomplishing more and living a better, more fulfilling life than you are.
+            </p>
+        </section>
+
+        <section class="missing-events" aria-labelledby="missing-events-title">
+            <div class="missing-events__inner">
+                <h2 id="missing-events-title" class="missing-events__title">
+                    Here are the events you've already missed during this time
+                </h2>
+
+                <div class="missing-events__grid">
+                    <article class="content-card">
+                        <figure class="content-card__image-frame">
+                            <img src="media/Photo1.png" alt="Breaking event preview" width="303" height="217">
+                        </figure>
+                        <div class="content-card__text-group">
+                            <h3 class="content-card__title">A Group Photo Taken "Just Because"</h3>
+                            <p class="content-card__text">They just ended up in the same place at the same time and
+                                snapped a quick photo the kind that later floats around in the group chat, picking up
+                                tiny reactions and inside jokes.</p>
+                        </div>
+                        <button class="button button--primary-s content-card__button" type="button">VIEW
+                            SNAPSHOT</button>
+                    </article>
+
+                    <article class="content-card">
+                        <figure class="content-card__image-frame">
+                            <img src="media/Photo2.png" alt="Breaking event preview" width="303" height="217">
+                        </figure>
+                        <div class="content-card__text-group">
+                            <h3 class="content-card__title">A Meetup That Formed A New Inside Joke</h3>
+                            <p class="content-card__text">A couple of friends hung out and accidentally coined a phrase
+                                they now keep referencing. Not a big event - just one of those moments that stick.</p>
+                        </div>
+                        <button class="button button--primary-s content-card__button" type="button">JOIN THE
+                            THREAD</button>
+                    </article>
+
+                    <article class="content-card">
+                        <figure class="content-card__image-frame">
+                            <img src="media/Photo3.png" alt="Breaking event preview" width="303" height="217">
+                        </figure>
+                        <div class="content-card__text-group">
+                            <h3 class="content-card__title">A Conversation That Connected People</h3>
+                            <p class="content-card__text">Nothing dramatic - just one of those warm, easy conversations
+                                that sometimes turn into memories. It happened, it passed, and you weren't there to
+                                catch it.</p>
+                        </div>
+                        <button class="button button--primary-s content-card__button" type="button">SEE WHAT THEY
+                            SHARED</button>
+                    </article>
+
+                    <article class="content-card">
+                        <figure class="content-card__image-frame">
+                            <img src="media/Photo4.png" alt="Breaking event preview" width="303" height="217">
+                        </figure>
+                        <div class="content-card__text-group">
+                            <h3 class="content-card__title">A Spontaneous Walk After Sunset</h3>
+                            <p class="content-card__text">Someone suggested fresh air, others agreed. No hype, no plan -
+                                just an easy moment.</p>
+                        </div>
+                        <button class="button button--primary-s content-card__button" type="button">SEE THE
+                            VIBE</button>
+                    </article>
+
+                    <article class="content-card">
+                        <figure class="content-card__image-frame">
+                            <img src="media/Photo5.png" alt="Breaking event preview" width="303" height="217">
+                        </figure>
+                        <div class="content-card__text-group">
+                            <h3 class="content-card__title">A Quick Exchange Of Recommendations</h3>
+                            <p class="content-card__text">People dropped a few music and book suggestions into the chat.
+                                It wasn't curated or saved anywhere, just a small burst of sharing.</p>
+                        </div>
+                        <button class="button button--primary-s content-card__button" type="button">SEE THE
+                            PICKS</button>
+                    </article>
+
+                    <article class="content-card">
+                        <figure class="content-card__image-frame">
+                            <img src="media/Photo6.png" alt="Breaking event preview" width="303" height="217">
+                        </figure>
+                        <div class="content-card__text-group">
+                            <h3 class="content-card__title">A Birthday Call That Lasted Longer Than Planned</h3>
+                            <p class="content-card__text">It wasn't a big deal - just a casual check-in that turned into
+                                stories and laughter. The soft type of connection, not posted anywhere.</p>
+                        </div>
+                        <button class="button button--primary-s content-card__button" type="button">HEAR THE
+                            ECHOES</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="site-conclusion" class="conclusion-title" aria-labelledby="conclusion-title">
+            <div class="conclusion__inner">
+                <div class="conclusion__copy">
+                    <h2 id="conclusion-title" class="conclusion__title">
+                        When you feel like you're running out of time, ask yourself if you really need to do it.
+                    </h2>
+                    <p class="conclusion__text">
+                        FOMO can cause you to lose sight of your own goals and objectives. This turns your life into
+                        chaos:
+                        you start moving in several directions at once, trying to do everything, and ultimately achieve
+                        good
+                        results nowhere.
+                    </p>
+                </div>
+                <a href="#" id="trigger-jomo" class="button button--secondary-l conclusion__action">turn down the
+                    noise</a>
+            </div>
+        </section>
+    </main>
+    <div id="jomo-popup" class="jomo-overlay" aria-hidden="true">
+        <h1 class="jomo-overlay__title">feel JOMO</h1>
+    </div>
+
+    <footer id="site-footer" class="footer">
+        <div class="footer__inner">
+            <div class="footer__columns">
+                <div class="footer__col footer__col--contact">
+                    <h3>Contact</h3>
+                    <address>
+                        9565 S. Railroad Dr.<br>
+                        Spring Valley, NY 10977<br>
+                        United States<br>
+                        0800 01234 5678
+                    </address>
+                </div>
+
+                <div class="footer__col footer__col--nav">
+                    <h3>Navigation</h3>
+                    <ul class="footer__list">
+                        <li><a href="#" class="footer__link">Home</a></li>
+                        <li><a href="#" class="footer__link">Navigation Item</a></li>
+                        <li><a href="#" class="footer__link">Other Nav Item</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__col footer__col--social">
+                    <h3>Social media</h3>
+                    <ul class="footer__list">
+                        <li><a href="#" class="footer__link">Twitter</a></li>
+                        <li><a href="#" class="footer__link">Facebook</a></li>
+                        <li><a href="#" class="footer__link">Instagram</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__col footer__col--legal">
+                    <h3>Legal</h3>
+                    <ul class="footer__list">
+                        <li><a href="#" class="footer__link">Privacy Policy</a></li>
+                        <li><a href="#" class="footer__link">Cookie Agreement</a></li>
+                        <li><a href="#" class="footer__link">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+    <script src="https://mcp.figma.com/mcp/html-to-design/capture.js" async></script>
+</body>
+
+</html>

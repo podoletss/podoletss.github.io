@@ -1,0 +1,58 @@
+/* ================= JOMO OVERLAY (ПОПАП-ПАСТКА) ================= */
+
+.jomo-overlay {
+    position: fixed;
+    /* Фіксується намертво відносно екрана */
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    height: 100svh;
+    /* Для мобільних пристроїв */
+    background-color: var(--gray-900, #1C1C1C);
+
+    /* Найвищий пріоритет накладання, щоб перекрити хедер, вени та футер */
+    z-index: 9999;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: var(--space-sm, 20px);
+    box-sizing: border-box;
+
+    /* Початковий стан: невидимий */
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    /* Плавна поява (ефект заспокоєння) */
+    transition: opacity 0.5s ease, visibility 0.5s ease;
+}
+
+/* Стан, коли попап активовано скриптом */
+.jomo-overlay.is-active {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+.jomo-overlay__title {
+    margin: 0;
+    color: var(--primary-300, #C7CEE2);
+    font-family: var(--font-heading);
+    font-size: var(--text-h1);
+    font-weight: var(--fw-h1);
+    line-height: var(--lh-h1);
+    letter-spacing: var(--ls-h1);
+    text-transform: var(--tt-h1);
+    text-align: center;
+
+    /* Компенсація візуального зміщення через гігантський letter-spacing (96px) */
+    margin-right: calc(var(--ls-h1) * -1);
+}
+
+/* Блокування скролу на сайті під попапом */
+body.jomo-locked {
+    overflow: hidden !important;
+    height: 100vh !important;
+}

@@ -1,0 +1,69 @@
+.hero {
+    position: relative;
+    min-height: 473px;
+    width: 100%;
+    overflow: visible;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    top: -569px;
+    left: 0;
+    z-index: 1;
+    width: max(1687px, 100vw);
+    aspect-ratio: 1687 / 1612;
+    transform: none;
+    background-image: url("../../media/hero-background.png");
+    background-position: left top;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    pointer-events: none;
+}
+
+.hero__decoration {
+    position: absolute;
+    top: -60px;
+    bottom: -350px;
+    left: 50%;
+    z-index: 1;
+    display: block;
+    width: auto;
+    height: calc(100% + 410px);
+    transform: translateX(-50%);
+    pointer-events: none;
+}
+
+.hero__fomo {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    z-index: 1;
+    display: block;
+    width: 1440px;
+    height: 473px;
+    object-fit: contain;
+    transform: translateX(-50%);
+    pointer-events: none;
+}
+
+.hero__content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    z-index: 3;
+    min-height: 473px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 52px;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.hero__title {
+    margin: 0;
+    color: var(--secondary-500, #FD0001);
+    text-align: center;
+}

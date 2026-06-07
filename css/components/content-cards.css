@@ -1,0 +1,143 @@
+.content-card {
+    position: relative;
+    display: flex;
+    width: 542px;
+    height: 603px;
+    padding: 46px 28px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 69px;
+    overflow: hidden;
+    background: var(--Landing-Specials-gray-50-t30, rgba(253, 253, 253, 0.30));
+    -webkit-backdrop-filter: blur(20px);
+    backdrop-filter: blur(20px);
+    transition: background 600ms cubic-bezier(0.1, 1, 0.1, 1);
+    z-index: 1;
+}
+
+.content-card__image-frame {
+    width: 303px;
+    height: 217px;
+    flex-shrink: 0;
+    position: relative;
+    z-index: 2;
+
+    transition:
+        width 600ms cubic-bezier(0.1, 1, 0.1, 1),
+        height 600ms cubic-bezier(0.1, 1, 0.1, 1),
+        left 600ms cubic-bezier(0.1, 1, 0.1, 1),
+        bottom 600ms cubic-bezier(0.1, 1, 0.1, 1),
+        z-index 600ms step-end;
+}
+
+.content-card__image-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.content-card__text-group {
+    display: flex;
+    flex-direction: column;
+    align-self: stretch;
+    gap: 8px;
+    position: relative;
+    z-index: 4;
+}
+
+.content-card__title {
+    align-self: stretch;
+    color: var(--secondary-500, #FD0001);
+    text-align: center;
+    transition: color 600ms cubic-bezier(0.1, 1, 0.1, 1);
+}
+
+.content-card__text {
+    align-self: stretch;
+    color: var(--gray-900, #1C1C1C);
+    text-align: center;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 4;
+    line-clamp: 4;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    opacity: 1;
+    visibility: visible;
+    max-height: 100px;
+    transition:
+        opacity 400ms ease,
+        visibility 400ms ease,
+        max-height 600ms cubic-bezier(0.1, 1, 0.1, 1);
+}
+
+.content-card--expired::before {
+    content: "";
+    position: absolute;
+    left: -38px;
+    bottom: -15px;
+    width: 614px;
+    height: 632px;
+    background: var(--Landing-Specials-blue-900-t50, rgba(20, 27, 47, 0.50));
+    -webkit-backdrop-filter: blur(20px);
+    backdrop-filter: blur(20px);
+    z-index: 3;
+    pointer-events: none;
+
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 600ms cubic-bezier(0.1, 1, 0.1, 1), visibility 600ms cubic-bezier(0.1, 1, 0.1, 1);
+}
+
+.content-card__button {
+    position: relative;
+    z-index: 4;
+    transition: background 600ms cubic-bezier(0.1, 1, 0.1, 1), color 600ms cubic-bezier(0.1, 1, 0.1, 1);
+}
+
+
+/* АНІМАЦІЯ */
+
+.content-card--expired {
+    background: transparent;
+}
+
+.content-card--expired::before {
+    opacity: 1;
+    visibility: visible;
+}
+
+.content-card--expired .content-card__image-frame {
+    width: 614px;
+    height: 632px;
+    position: absolute;
+    left: -38px;
+    bottom: -15px;
+    z-index: 2;
+}
+
+.content-card--expired .content-card__title {
+    color: var(--primary-400, #919FC5);
+    font-size: 0;
+}
+
+.content-card--expired .content-card__title::after {
+    content: "Oops... Too late...";
+    font-size: 24px;
+}
+
+.content-card--expired .content-card__text {
+    opacity: 0;
+    visibility: hidden;
+    max-height: 0;
+    margin: 0;
+}
+
+.content-card--expired .content-card__button {
+    pointer-events: none;
+    border-radius: 68px;
+    border: none;
+    background: var(--gray-400, #A9A9A9);
+    color: var(--gray-50, #FDFDFD);
+}

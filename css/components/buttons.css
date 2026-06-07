@@ -1,0 +1,52 @@
+.button {
+    box-sizing: border-box;
+    margin: 0;
+    font-family: var(--font-body);
+    font-size: var(--text-button);
+    font-weight: var(--fw-button);
+    line-height: var(--lh-button);
+    letter-spacing: var(--ls-button);
+    text-transform: var(--tt-button);
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    -webkit-appearance: none;
+    appearance: none;
+}
+
+.button--primary-s,
+.button--secondary-s,
+.button--primary-l,
+.button--secondary-l {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    border-radius: 68px;
+}
+
+.button--primary-s,
+.button--secondary-s {
+    padding: 12px 24px;
+}
+
+.button--primary-l,
+.button--secondary-l {
+    padding: 20px 46px;
+}
+
+.button--primary-s,
+.button--primary-l {
+    border: none;
+    background: var(--secondary-500);
+    color: #fff;
+}
+
+.button--secondary-s,
+.button--secondary-l {
+    border: 2px solid var(--secondary-500);
+    background: transparent;
+    color: var(--secondary-500);
+    -webkit-backdrop-filter: blur(var(--bg-blur));
+    backdrop-filter: blur(var(--bg-blur));
+}

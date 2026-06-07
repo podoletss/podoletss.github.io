@@ -1,0 +1,36 @@
+.conclusion {
+    width: 100%;
+    padding: var(--space-sm);
+    background-color: var(--gray-100);
+}
+
+.conclusion__inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-lg);
+    max-width: var(--container-width);
+    margin-inline: auto;
+    text-align: center;
+}
+
+.conclusion__copy {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+    max-width: 878px;
+}
+
+.conclusion__title {
+    margin: 0;
+    color: var(--gray-900);
+}
+
+.conclusion__text {
+    margin: 0;
+    color: var(--gray-900);
+}
+
+.conclusion__action {
+    margin: 0;
+}

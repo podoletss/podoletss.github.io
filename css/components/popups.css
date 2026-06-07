@@ -1,0 +1,43 @@
+.popup {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 64px 42px 32px;
+    height: max-content;
+
+    background: var(--Landing-Specials-gray-50-t30, rgba(253, 253, 253, 0.30));
+    -webkit-backdrop-filter: blur(20px);
+    backdrop-filter: blur(20px);
+    transition: opacity 0.2s ease, visibility 0.2s ease;
+
+    overflow: hidden;
+}
+
+.popup--s {
+    width: 317px;
+    gap: 28px;
+}
+
+.popup--m {
+    width: 429px;
+    gap: 32px;
+}
+
+.popup__text {
+    align-self: stretch;
+    color: var(--secondary-500, #FD0001);
+    text-align: center;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    line-height: 1.4;
+}
+
+.popup--hidden {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
